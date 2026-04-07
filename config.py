@@ -1,0 +1,2 @@
+# Testing Leviathan Radar
+AWS_ACCESS_KEY_ID = "AKIA1234567890ABCDEF"
